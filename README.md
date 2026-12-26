@@ -30,8 +30,7 @@ This project uses Python, Pandas, and NumPy to explore and analyze movie data.
 
 &#x20;  ```bash
 
-&#x20;  pip install pandas numpy
-
+pip install -r requirements.txt
 &#x20;  ```
 
 3\. Run the analysis:
