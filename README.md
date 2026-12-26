@@ -47,3 +47,12 @@ This project uses Python, Pandas, and NumPy to explore and analyze movie data.
 ## Limitation
 
 The dataset contains missing information. Filling missing values with "Unknown" or the median may affect some analysis results.
+
+
+## Results
+
+- Grouped movies by director and calculated average revenue and total movies.
+- Saved the director statistics in `results/summary.csv`.
+- Added a NumPy Z-score column to measure how each movie's popularity differs from the average popularity.
+
+- The summary includes results for each director, sorted by average revenue.
