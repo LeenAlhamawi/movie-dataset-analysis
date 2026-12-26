@@ -58,3 +58,10 @@ The dataset contains missing information. Filling missing values with "Unknown" 
 - The summary includes results for each director, sorted by average revenue.
 This project uses Python, Pandas, and NumPy for data analysis.
 This project demonstrates data analysis using Pandas and NumPy.
+## How to Run
+
+1. Install Python.
+2. Install the required libraries:
+
+   ```bash
+   pip install pandas numpy
