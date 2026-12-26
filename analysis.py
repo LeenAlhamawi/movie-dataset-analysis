@@ -7,6 +7,7 @@ BASE_DIR = Path(__file__).resolve().parent
 
 # Load dataset
 df = pd.read_csv(BASE_DIR / "data" / "movies.csv")
+print(df.columns) 
 
 # Display first 5 rows
 print("First 5 rows:")
@@ -84,8 +85,14 @@ director_stats = director_stats.sort_values(
     by="average_revenue", ascending=False
 )
 
-print("\nDirector statistics:")
-print(director_stats.head(10))
+# Create results folder if it does not exist
+results_dir = BASE_DIR / "results"
+results_dir.mkdir(exist_ok=True)
+
+# Save summary to CSV
+director_stats.to_csv(results_dir / "summary.csv")
+
+print("\nDirector statistics saved to results/summary.csv")
 
 # Convert popularity column to NumPy array
 popularity_array = df["popularity"].to_numpy()
@@ -129,3 +136,14 @@ numpy_std = np.std(popularity_array)
 print("\nStandard deviation comparison:")
 print("Pandas standard deviation:", pandas_std)
 print("NumPy standard deviation:", numpy_std)
+# Pandas uses ddof=1 by default (sample standard deviation),
+# while NumPy uses ddof=0 by default (population standard deviation).
+
+# Calculate Z-score using NumPy
+df["popularity_zscore"] = (
+    popularity_array - np.mean(popularity_array)
+) / np.std(popularity_array)
+
+# Display first 5 rows
+print("\nPopularity Z-score:")
+print(df[["title", "popularity_zscore"]].head())
