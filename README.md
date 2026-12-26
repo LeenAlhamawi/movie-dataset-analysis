@@ -65,3 +65,9 @@ This project demonstrates data analysis using Pandas and NumPy.
 
    ```bash
    pip install pandas numpy
+
+## Limitations
+
+- The analysis is based on one movie dataset.
+- Missing values were handled using simple methods such as median imputation and filling text values with "Unknown".
+- The results depend on the quality and completeness of the dataset.
