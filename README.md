@@ -57,3 +57,4 @@ The dataset contains missing information. Filling missing values with "Unknown" 
 
 - The summary includes results for each director, sorted by average revenue.
 This project uses Python, Pandas, and NumPy for data analysis.
+This project demonstrates data analysis using Pandas and NumPy.
