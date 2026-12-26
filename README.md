@@ -56,4 +56,3 @@ The dataset contains missing information. Filling missing values with "Unknown" 
 - Added a NumPy Z-score column to measure how each movie's popularity differs from the average popularity.
 
 - The summary includes results for each director, sorted by average revenue.
-Temporary test
