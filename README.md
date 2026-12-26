@@ -1,79 +1,49 @@
-\# Movie Dataset Analysis
+# Movie Dataset Analysis
 
+## Dataset
 
+- **Name:** TMDB 5000 Movie Dataset
+- **Source:** [Kaggle - TMDB 5000 Movie Dataset](https://www.kaggle.com/datasets/tmdb/tmdb-movie-metadata)
+- **Rows:** 4,803
+- **Columns:** 24
+- **File:** `data/movies.csv`
 
-\## Dataset
-
-\- \*\*Name:\*\* TMDB 5000 Movie Dataset
-
-\- \*\*Source:\*\* \[Kaggle - TMDB 5000 Movie Dataset](https://www.kaggle.com/datasets/tmdb/tmdb-movie-metadata)
-
-\- \*\*Rows:\*\* 4,803
-
-\- \*\*Columns:\*\* 24
-
-\- \*\*File:\*\* `data/movies.csv`
-
-
-
-\## Project Description
+## Project Description
 
 This project uses Python, Pandas, and NumPy to explore and analyze movie data.
 
+## How to Run
 
+1. Install Python.
+2. Install the required libraries:
 
-\## How to Run
+   ```bash
+   pip install -r requirements.txt
+   ```
 
-1\. Install Python.
+3. Run the analysis:
 
-2\. Install the required libraries:
+   ```bash
+   python analysis.py
+   ```
 
-&#x20;  ```bash
+## Analysis
 
-pip install -r requirements.txt
-&#x20;  ```
+- Loading and exploring the dataset.
+- Checking and handling missing values.
+- Selecting and filtering data using Pandas.
+- Creating a profit column.
+- Sorting and grouping movie data.
+- Calculating statistical measures using NumPy.
+- Normalizing popularity values.
 
-3\. Run the analysis:
+## Findings
 
-&#x20;  ```bash
+- The dataset contains 4,803 movies and 24 columns.
+- Several columns contain missing values, especially `homepage` and `tagline`.
+- A new `profit` column was created by subtracting budget from revenue.
+- NumPy was used to calculate popularity statistics and identify the movie with the highest popularity.
 
-&#x20;  python analysis.py
-
-&#x20;  ```
-
-
-
-\## Analysis
-
-\- Loading and exploring the dataset.
-
-\- Checking and handling missing values.
-
-\- Selecting and filtering data using Pandas.
-
-\- Creating a profit column.
-
-\- Sorting and grouping movie data.
-
-\- Calculating statistical measures using NumPy.
-
-\- Normalizing popularity values.
-
-
-
-\## Findings
-
-\- The dataset contains 4,803 movies and 24 columns.
-
-\- Several columns contain missing values, especially `homepage` and `tagline`.
-
-\- A new `profit` column was created by subtracting budget from revenue.
-
-\- NumPy was used to calculate popularity statistics and identify the movie with the highest popularity.
-
-
-
-\## Limitation
+## Limitation
 
 The dataset contains missing information. Filling missing values with "Unknown" or the median may affect some analysis results.
-
